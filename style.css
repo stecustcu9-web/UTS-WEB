@@ -23,7 +23,7 @@ body{
 .isi {
     padding: 0px 0px 0px 0px;
     margin: 0px 0px 0px 0px;
-    line-height: 0px;
+
     /* background-color: aquamarine; */
 }
 
@@ -32,7 +32,7 @@ body{
     font-weight: bold;
     font-size: 30px;
     /* background-color: bisque; */
-    line-height: 0px;
+    /* line-height: 0px; */
 }
 
 .isi p {
