@@ -1,0 +1,56 @@
+body{
+    background-color: rgb(214, 214, 214);
+}
+
+.heading {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 0px 20px 20px 0px;
+    /* background-color: rgb(255, 255, 255); */
+    margin: 20px 20px 20px 20px;
+}
+
+.heading h1 {
+    padding: 10px 10px 10px 10px;
+    margin: 0px 0px 0px 0px;
+    text-align: center;
+    /* background-color: bisque; */
+}
+
+.heading .isi .judul {
+    /* background-color: bisque; */
+}
+
+.isi {
+    padding: 0px 0px 0px 0px;
+    margin: 0px 0px 0px 0px;
+    line-height: 0px;
+    /* background-color: aquamarine; */
+}
+
+.isi .judul {
+    padding-bottom: 0px;
+    font-weight: bold;
+    font-size: 30px;
+    /* background-color: bisque; */
+    line-height: 0px;
+}
+
+.isi p {
+    padding: 0px 0px 0px 0px;
+    margin: 0px 0px 0px 0px;
+    line-height: 20px;
+    /* background-color: bisque; */
+}
+
+.isi strong {
+    padding: 0px 0px 0px 0px;
+    margin: 0px 0px 0px 0px;
+    line-height: 20px;
+    
+}
+.isi li {
+    padding: 0px 0px 0px 0px;
+    margin: 0px 0px 0px 0px;
+    line-height: 20px;
+    /* background-color: aquamarine; */
+}
